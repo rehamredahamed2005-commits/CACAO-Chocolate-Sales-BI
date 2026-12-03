@@ -33,7 +33,8 @@ div[data-testid="stTabs"] button{font-weight:700}
 </style>
 """, unsafe_allow_html=True)
 
-DATA_DIR = Path("data/raw")
+BASE_DIR = Path(__file__).resolve().parent
+DATA_DIR = BASE_DIR / "data" / "raw"
 DATA_DIR.mkdir(parents=True, exist_ok=True)
 
 # ---------- helpers ----------
