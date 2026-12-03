@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+venv/
+.streamlit/secrets.toml
+outputs/*
+!.gitkeep
+.env
+*.pyc
